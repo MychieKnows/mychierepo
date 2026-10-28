@@ -8,20 +8,26 @@ body {
   margin: auto;
   padding: 30px;
   background:#f4f3ee;
-  border-radius: 15px; }
+  border-radius: 15px; 
+}
+@import url('https://fonts.googleapis.com/css2?family=Boogaloo&display=swap');
 
+body {
+    font-family: "Boogaloo", cursive;
+    font-size: 1.3rem;
+}
+/*
 @font-face {
   font-family: "KG Red Hands";
   src: url("/fonts/KGRedhands.woff2") format("woff2"),
        url("/fonts/KGRedhands.woff") format("woff"),
        url("/fonts/KGRedhands.ttf") format("truetype");
 }
-
 body {
   font-family: "KG Red Hands", sans-serif;
 
 }
-
+*/
 p, h1, h2, h3, h4, marquee, summary {
   color: #202c59;
 }
@@ -53,9 +59,11 @@ nav ul li a {
   text-decoration: none;
   font-size: 1.2rem;
   transition: color 0.3s ease-out; /* smooth transition for hover effect */
+  Transition: letter-spacing 0.6s ease-out; /* smooth transition for hover effect */
 }
 nav ul li a:hover {
   color: #5f0231;
+  letter-spacing: 4px;
 }
 .pagedoll {
   position: fixed !important;   /* float outside the cream box */
@@ -81,14 +89,29 @@ body {
   margin-top: 40px;
   padding-bottom: 60px;
 }
+@media (max-width: 500px) {
+  .me {
+    flex-direction: column; /* stack items vertically on small screens */
+    align-items: center;     /* center items horizontally */
+  }
+}
 .me {
   display: flex;
   align-items:start;
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+
+.me {
+  display: flex;
+  align-items:start;
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
 }
 .fan {
   max-width: 170px;
   height: auto;
   margin-right: 20px;
+  display: flex;
+  align-items: center;
 }
 .myfrikin-about {
   flex: 1;
@@ -96,6 +119,7 @@ body {
 .linkks {
   color: #a30b37; /* default link color */
   transition: color 0.3s ease-out; /* smooth transition for hover effect */
+  transition: letter-spacing 0.6s ease-out; /* smooth transition for hover effect */
 }
 .linkks:link {
   color: #a30b37; /* unvisited link */
@@ -105,6 +129,7 @@ body {
 }
 .linkks:hover {
   color: #5f0231; /* hover link */
+  letter-spacing: 2px;
 }
 .linkks:active {
   color: #a30b37; /* active link */
@@ -112,6 +137,13 @@ body {
 /* Hide the StrawPage promo button */
 a[href*="straw.page/make"] {
   display: none !important;
+}
+summary {
+  transition: letter-spacing 0.6s ease-out; /* smooth transition for hover effect */
+}
+summary:hover {
+  letter-spacing: 4px;
+  text-decoration: underline; /* optional: adds underline on hover */
 }
 .video-container {
   max-width: 800px;   /* your preferred desktop size */
@@ -183,12 +215,14 @@ select:hover {
 
 #statuscafe a:hover {
   color: #202c59;   /* hover color */
+  letter-spacing: 2px;
+  transition: letter-spacing 0.3s ease-out; /* smooth transition for hover effect */
 }
 .butt {
   height: 31px;
     transition: height 0.2s ease-out; /* smooth transition for hover effect */
 }
 .butt:hover {
-  height: 33px;
+  width: 97px;
 }
 
