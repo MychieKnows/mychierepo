@@ -1,20 +1,32 @@
-body {
-  background: url('https://images.pexels.com/photos/19670/pexels-photo.jpg') no-repeat center center fixed;
-  background-size: cover;
-  background-position: center;
-}
-.container {
-  max-width: 900px;
-  margin: auto;
-  padding: 30px;
-  background:#f9faff;
-  border-radius: 0px; 
-}
-@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
 
 body {
-    font-family: "Jersey 25", cursive;
-    font-size: 1.3rem;
+  background: url('https://mychieknows.nekoweb.org/photoeffect-halftone-735x490.png') no-repeat center center fixed;
+  background-size: cover;        /* Fill the screen */
+  background-repeat: no-repeat;  /* Prevent tiling */
+  background-position: center;   /* Center the image */
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  background:#FCFCFD;
+  border-radius: 0px; 
+  overflow: hidden; /* Prevents content from overflowing the container */
+}
+@import url('https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One&display=swap');
+
+p, marquee, ul, li {
+    font-family: "BIZ UDPGothic", cursive;
+    font-size: 1.0rem;
+}
+h1, h2, h3, h4, summary {
+    font-family: "Mochiy Pop P One", cursive;
+}
+#statuscafe-content, #statuscafe-username {
+    font-family: "BIZ UDPGothic", cursive;
+    font-size: 1.0rem;
 }
 /*
 @font-face {
@@ -28,20 +40,24 @@ body {
 
 }
 */
-p, h1, h2, h3, h4, marquee, summary {
-  color: #576596;
+p, marquee {
+  color: #0E1B4D;
 }
-
+h2, h3, h4 {
+  color: #B4BDDE;
+}
+ h1 , summary {
+  color: #6C7DBA;
+}
 *{
   margin: 0;
   padding: 0;
 }
 nav{
-  background: #3f4c7a;
+  background: #B4BDDE;
   padding : 1rem;
-  width: calc(100% + 60px); /* 30px left + 30px right padding */
-  margin-left: -30px;
-  margin-right: -30px;
+  margin-left: -20px;
+  margin-right: -20px;
   box-sizing: border-box;
 }
 nav ul {
@@ -62,7 +78,7 @@ nav ul li a {
   Transition: letter-spacing 0.6s ease-out; /* smooth transition for hover effect */
 }
 nav ul li a:hover {
-  color: #0d216b;
+  color: #6C7DBA;
   letter-spacing: 4px;
 }
 .pagedoll {
@@ -77,46 +93,47 @@ nav ul li a:hover {
 }
 footer {
   color: #202c59;
-  background-color: #3f4c7a; 
+  background-color: #B4BDDE; 
   padding: 10px;
   text-align: center;       /* center the text inside */
-  width: calc(100% + 60px); /* 30px left + 30px right padding */
-  margin-left: -30px;
-  margin-right: -30px;
+  margin-left: -20px;
+  margin-right: -20px;
   box-sizing: border-box;
 }
 body {
   margin-top: 40px;
   padding-bottom: 60px;
 }
-@media (max-width: 500px) {
-  .me {
-    flex-direction: column; /* stack items vertically on small screens */
-    align-items: center;     /* center items horizontally */
-  }
+@media (max-width: 900px) {
+  body {
+    margin-top: 0px;
+    padding-bottom: 0px;
+}
 }
 .me {
-  display: flex;
-  align-items:start;
-  flex-wrap: wrap; /* allows wrapping on smaller screens */
+    display: flex;
+    justify-content: center; /* centers contents */
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    text-align: center;
+    gap: 20px; /* replaces margin-right on .fan */
+    width: 700px;
 }
 
-.me {
-  display: flex;
-  align-items:start;
-  flex-wrap: wrap; /* allows wrapping on smaller screens */
+.fan {
+    width: 170px;
+    height: auto;
+    display: block;
+    transition: width 0.1s ease-out;
 }
-.fan  {
-  width: 170px;
-  height: auto;
-  margin-right: 20px;
-  margin-bottom: 20px;
-  display: flex;
-  align-items: center;
-  transition: width 0.1s ease-out; /* smooth transition for hover effect */
-}
-.fan :hover {
-  width: 200px;
+
+@media (max-width: 770px) {
+    .me {
+        flex-direction: column;
+        align-items: center;
+        width: 100%; /* full width on small screens */
+    }
 }
 .myfrikin-about {
   flex: 1;
