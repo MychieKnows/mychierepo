@@ -22,11 +22,17 @@ p, marquee, ul, li {
     font-size: 1.0rem;
 }
 h1, h2, h3, h4, summary {
+    font-weight: normal;
     font-family: "Mochiy Pop P One", cursive;
 }
 #statuscafe-content, #statuscafe-username {
     font-family: "BIZ UDPGothic", cursive;
     font-size: 1.0rem;
+}
+b {
+    font-family: "Mochiy Pop P One", cursive;
+    font-size: 1.0rem;
+    font-weight: normal;
 }
 /*
 @font-face {
@@ -134,6 +140,23 @@ body {
         align-items: center;
         width: 100%; /* full width on small screens */
     }
+
+}
+@media (max-width: 700px) {
+    .sandwiched-shit {
+        flex-direction: column;
+        width: 100%; /* full width on small screens */
+    }
+    .shit-1 {
+        justify-content: center;
+        align-items: center;
+        width: 100%; /* full width on small screens */
+    }
+    .shit-2 {
+        justify-content: center;
+        align-items: center;
+        width: 100%; /* full width on small screens */
+    }    
 }
 .myfrikin-about {
   flex: 1;
@@ -147,6 +170,7 @@ body {
   color: #576596; /* default link color */
   transition: color 0.3s ease-out; /* smooth transition for hover effect */
   transition: letter-spacing 0.9s ease-out; /* smooth transition for hover effect */
+  font-family: "Mochiy Pop P One", cursive;
 }
 .linkks:link {
   color: #576596; /* unvisited link */
@@ -161,10 +185,33 @@ body {
 .linkks:active {
   color: #576596; /* active link */
 }
-/* Hide the StrawPage promo button */
-a[href*="straw.page/make"] {
-  display: none !important;
+
+.sandwiched-shit {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    text-align: left;
+    gap: 20px; /* replaces margin-right on .fan */
+    width: 700px;
+    overflow: hidden;
 }
+.shit-1 {
+  justify-content: right;
+  align-content: right;
+  align-items: right;
+  flex-wrap: wrap;
+  margin: 0 auto;
+
+}
+.shit-2 {
+  justify-content: left;
+  align-items: left;
+  flex-wrap: wrap;
+  margin: 0 auto;
+
+}
+
 summary {
   transition: letter-spacing 0.9s ease-out; /* smooth transition for hover effect */
 }
@@ -196,10 +243,11 @@ select:hover {
 .POOOPPbox {
   background-color: #fbfcff;
   padding: 1em;
-  border: 2px solid #d4deec;
+  border: 3px solid #d4deec;
+  border-style: dashed;
   border-radius: 15px;
   margin-bottom: 10px;
-  width: 70%;
+  width: 75%;
   height: 350px;
 
   /* Key additions */
